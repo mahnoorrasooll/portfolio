@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-labelledby="title description">
+  <title id="title">Mahnoor Rasool monogram</title>
+  <desc id="description">A flowing letter M in a violet-to-blue gradient.</desc>
+  <defs>
+    <linearGradient id="mahnoor-gradient" x1="49" y1="64" x2="186" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7a22ff"/>
+      <stop offset="0.52" stop-color="#4f46f5"/>
+      <stop offset="1" stop-color="#0795e8"/>
+    </linearGradient>
+  </defs>
+  <path d="M65 131 89 97l28 35-5-68 58 67" fill="none" stroke="url(#mahnoor-gradient)"
+    stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
